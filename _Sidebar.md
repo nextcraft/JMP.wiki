@@ -1,1 +1,1 @@
-To add a new module idea or contact members from @nextcraft/owners .
+To add a new module idea or show interest in getting you module listed here, contact Ashish Sharma.
