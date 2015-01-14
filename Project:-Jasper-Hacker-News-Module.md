@@ -14,3 +14,6 @@
 
 ## Meeting on 11/09/2014 on Project Planning
 See the meeting transcript at [transcript](https://drive.google.com/open?id=0B13-AC_YlWQ5SFdYV0NUbFhOcm8&authuser=0)
+
+## Final Project Report
+[Link](http://nextcraft.org/assets/pdf/jmp-hacker-news-project-final-report.pdf)
